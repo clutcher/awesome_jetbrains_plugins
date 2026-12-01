@@ -148,6 +148,10 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 显示 OpenCV 图像（ndarray 或 Mat），而无需使用其他工具停止调试器。
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * 允许以二进制/十六进制模式查看和编辑任何文件。
+* [i18n Studio](https://plugins.jetbrains.com/plugin/35461-i18n-studio)
+    * 为 i18next、vue-i18n 和 next-intl 提供内联翻译显示、缺失键检查和键导航，也支持 IntelliJ IDEA Community。免费，可选 Pro 版。
+* [SQLite Viewer & Editor for Free IDEs](https://plugins.jetbrains.com/plugin/36178-sqlite-viewer--editor-for-free-ides)
+    * 无需 Database Tools 即可打开、筛选和查询 .sqlite/.db 文件，适用于 Community 版和 Android Studio。免费，可选 Pro 版。
 
 ### 与其他工具的集成
 
@@ -374,6 +378,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * Amazon 的 AI 编码助手（前身为 CodeWhisperer）。提供代码补全、聊天和安全扫描。
 * [Lingma](https://plugins.jetbrains.com/plugin/17809-lingma--alibaba-cloud-ai-coding-assistant)
     * 阿里云 AI 编码助手。提供代码补全、多文件编辑和聊天功能。
+* [AI Code Review](https://plugins.jetbrains.com/plugin/36394-ai-code-review--gpt-claude-gemini-deepseek-ollama)
+    * 在提交窗口中审查未提交的更改，可使用自己的 API 密钥（OpenAI、Anthropic、Google、DeepSeek）或本地模型（Ollama、LM Studio）。免费，可选 Pro 版。
 
 ## 主题
 

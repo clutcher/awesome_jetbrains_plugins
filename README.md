@@ -165,6 +165,12 @@ list.
     * Displays an OpenCV Image (ndarray or Mat) without stopping the debugger with additional tools.
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * Allows viewing and edit any file in binary/hex mode.
+* [i18n Studio](https://plugins.jetbrains.com/plugin/35461-i18n-studio)
+    * Inline translations, missing-key checks and key navigation for i18next, vue-i18n and next-intl, also in IntelliJ IDEA
+      Community. Free, Pro optional.
+* [SQLite Viewer & Editor for Free IDEs](https://plugins.jetbrains.com/plugin/36178-sqlite-viewer--editor-for-free-ides)
+    * Open, filter and query .sqlite/.db files without Database Tools, so it works in Community editions and Android Studio.
+      Free, Pro optional.
 
 ### Integrations with other tools
 
@@ -404,6 +410,9 @@ All valuable Go plugins are now developed by JetBrains and are bundled into IDEs
     * Amazon's AI coding assistant (formerly CodeWhisperer). Provides code completion, chat, and security scanning.
 * [Lingma](https://plugins.jetbrains.com/plugin/17809-lingma--alibaba-cloud-ai-coding-assistant)
     * Alibaba Cloud AI coding assistant. Provides code completion, multi-file editing, and chat capabilities.
+* [AI Code Review](https://plugins.jetbrains.com/plugin/36394-ai-code-review--gpt-claude-gemini-deepseek-ollama)
+    * Reviews uncommitted changes in the commit window with your own API key (OpenAI, Anthropic, Google, DeepSeek) or a local
+      model (Ollama, LM Studio). Free, Pro optional.
 
 ## Themes
 
