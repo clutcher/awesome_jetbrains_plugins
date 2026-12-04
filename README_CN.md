@@ -148,6 +148,16 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 显示 OpenCV 图像（ndarray 或 Mat），而无需使用其他工具停止调试器。
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * 允许以二进制/十六进制模式查看和编辑任何文件。
+* [Cellwise: XLSX Viewer & Diff](https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff)
+    * 以只读表格打开 Excel 工作簿（.xlsx、.xlsm、.xltx、.xltm），并在 Git 和文件对比中逐单元格显示两个工作簿之间的差异。付费插件，提供 30 天试用。
+* [Logwright Log Viewer](https://plugins.jetbrains.com/plugin/36374-logwright-log-viewer)
+    * 任意大小日志文件的彩色查看器，小日志仍可在普通编辑器中编辑。付费插件，提供 30 天试用。
+* [Tablewright: SQLite Browser](https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser)
+    * 在 IDE 内以表格浏览器打开 SQLite 数据库文件（.sqlite、.db、.db3）。付费插件，提供 30 天试用。
+* [Lingowright: i18n Manager](https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager)
+    * 用译文代替 i18n 键显示，在代码中补全并检查键，并提供一个表格来编辑所有语言。付费插件，提供 30 天试用。
+* [Specwright for OpenAPI](https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi)
+    * 支持 OpenAPI 2.0、3.0、3.1 和 3.2：模式补全与验证、跨文件的 $ref 导航与重命名。付费插件，提供 30 天试用。
 
 ### 与其他工具的集成
 
@@ -205,6 +215,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 添加用于 shell 脚本编写的 IDE 功能（自动完成、语法突出显示等）。支持 Bash、POSIX 和 Zsh。
 * [PowerShell](https://plugins.jetbrains.com/plugin/10249-powershell)
     * 为 PowerShell 脚本添加 IDE 功能（自动完成、语法突出显示等）。
+* [Taskwright for Ansible](https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible)
+    * Ansible 支持：根据已安装的 ansible-doc 提供模块及选项的补全和检查，并支持 Jinja2。付费插件，提供 30 天试用。
 
 ## 特定语言
 
