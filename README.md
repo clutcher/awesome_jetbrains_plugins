@@ -165,6 +165,16 @@ list.
     * Displays an OpenCV Image (ndarray or Mat) without stopping the debugger with additional tools.
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * Allows viewing and edit any file in binary/hex mode.
+* [Cellwise: XLSX Viewer & Diff](https://plugins.jetbrains.com/plugin/36371-cellwise-xlsx-viewer--diff)
+    * Opens Excel workbooks (.xlsx, .xlsm, .xltx, .xltm) in a read-only grid and shows changes between two workbooks cell by cell in Git and file diffs. Paid plugin with a 30-day trial.
+* [Logwright Log Viewer](https://plugins.jetbrains.com/plugin/36374-logwright-log-viewer)
+    * Colour-coded viewer for log files of any size, while small logs stay editable in the normal editor. Paid plugin with a 30-day trial.
+* [Tablewright: SQLite Browser](https://plugins.jetbrains.com/plugin/36685-tablewright-sqlite-browser)
+    * Opens SQLite database files (.sqlite, .db, .db3) in a table browser inside the IDE. Paid plugin with a 30-day trial.
+* [Lingowright: i18n Manager](https://plugins.jetbrains.com/plugin/36683-lingowright-i18n-manager)
+    * Shows translated text in place of i18n keys, completes and checks keys in code, and gives one table to edit every locale. Paid plugin with a 30-day trial.
+* [Specwright for OpenAPI](https://plugins.jetbrains.com/plugin/36684-specwright-for-openapi)
+    * OpenAPI 2.0, 3.0, 3.1 and 3.2 support: schema completion and validation, $ref navigation and rename across files. Paid plugin with a 30-day trial.
 
 ### Integrations with other tools
 
@@ -227,6 +237,8 @@ list.
     * Add IDE capabilities for shell scripting (autocomplete, syntax highlight, etc.). Supports Bash, POSIX, and Zsh.
 * [PowerShell](https://plugins.jetbrains.com/plugin/10249-powershell)
     * Add IDE capabilities for PowerShell scripting (autocomplete, syntax highlight, etc.).
+* [Taskwright for Ansible](https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible)
+    * Ansible support: completion and checks for modules and options taken from your installed ansible-doc, plus Jinja2 support. Paid plugin with a 30-day trial.
 
 ## Language specific
 
