@@ -165,6 +165,10 @@ list.
     * Displays an OpenCV Image (ndarray or Mat) without stopping the debugger with additional tools.
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * Allows viewing and edit any file in binary/hex mode.
+* [Caddyfile Atlas](https://plugins.jetbrains.com/plugin/36623-caddyfile-atlas)
+    * Editing support for the Caddyfile (Caddy web server config): highlighting, completion of directives, navigation to snippets and matchers, formatting and inspections with quick fixes.
+
+
 
 ### Integrations with other tools
 
