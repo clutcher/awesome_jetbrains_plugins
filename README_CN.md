@@ -148,6 +148,10 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 显示 OpenCV 图像（ndarray 或 Mat），而无需使用其他工具停止调试器。
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * 允许以二进制/十六进制模式查看和编辑任何文件。
+* [Caddyfile Atlas](https://plugins.jetbrains.com/plugin/36623-caddyfile-atlas)
+    * 为 Caddy Web 服务器的配置文件 Caddyfile 提供编辑支持：语法高亮、指令补全、跳转到代码片段和匹配器、格式化，以及带快速修复的检查。
+
+
 
 ### 与其他工具的集成
 
