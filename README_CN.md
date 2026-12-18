@@ -182,6 +182,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 很长时间没有更新，但仍可在 IDE 中运行。
 * [Translation](https://plugins.jetbrains.com/plugin/8579-translation)
     * 将选定的文本翻译成所需的语言。支持 Google 翻译、Microsoft 翻译和 DeepL。
+* [Pair With Me](https://plugins.jetbrains.com/plugin/37267-pair-with-me)
+    * 跨 IntelliJ 平台 IDE 与 VS Code（及其衍生编辑器）的实时结对编程插件。在各自的编辑器中共同编辑同一个项目，支持共享终端、跟随模式和端到端加密。
 
 ### 云/DevOps 工具
 

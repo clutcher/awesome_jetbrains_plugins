@@ -202,6 +202,8 @@ list.
     * It was not updated for a long time, but still works in the IDE.
 * [Translation](https://plugins.jetbrains.com/plugin/8579-translation)
     * Translates selected text on desired language. Supports Google Translate, Microsoft Translate, and DeepL.
+* [Pair With Me](https://plugins.jetbrains.com/plugin/37267-pair-with-me)
+    * Live pair programming across IntelliJ-platform IDEs and VS Code (and forks). Edit the same project together, each in your own editor, with shared terminals, follow mode, and end-to-end encryption.
 
 ### Cloud/DevOps Tools
 
