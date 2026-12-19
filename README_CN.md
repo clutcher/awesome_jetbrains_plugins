@@ -148,6 +148,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 显示 OpenCV 图像（ndarray 或 Mat），而无需使用其他工具停止调试器。
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * 允许以二进制/十六进制模式查看和编辑任何文件。
+* [CertView Certificate Keystore](https://plugins.jetbrains.com/plugin/30727-x-509-certificate-viewer)
+    * 以可读视图打开证书和密钥库（PEM、DER、PKCS#12、JKS、PKCS#7）：主题、SAN、有效期、密钥用途、指纹和证书链，并提供过期提醒和 OCSP/CRL 检查。
 
 ### 与其他工具的集成
 

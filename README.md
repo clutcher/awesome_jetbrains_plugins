@@ -165,6 +165,8 @@ list.
     * Displays an OpenCV Image (ndarray or Mat) without stopping the debugger with additional tools.
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * Allows viewing and edit any file in binary/hex mode.
+* [CertView Certificate Keystore](https://plugins.jetbrains.com/plugin/30727-x-509-certificate-viewer)
+    * Opens certificates and keystores (PEM, DER, PKCS#12, JKS, PKCS#7) as a readable view: subject, SANs, validity, key usage, fingerprints and the chain, with expiry warnings and OCSP/CRL checks.
 
 ### Integrations with other tools
 
