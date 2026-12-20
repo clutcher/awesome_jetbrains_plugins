@@ -264,6 +264,9 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
 * [Gradle Utilities](https://plugins.jetbrains.com/plugin/16800-gradle-utilities)
     * 列出所有正在运行的 Gradle 守护程序、检查最新的 Gradle 版本、清除 Gradle 缓存和其他工具。
 
+* [MyBatis SQL Visualizer](https://plugins.jetbrains.com/plugin/33633-mybatis-sql-visualizer)
+    * 不启动应用就能预览 MyBatis / MyBatis-Plus Wrapper、Mapper XML、注解与 JPA/HQL 的最终 SQL，运行期还能捕获真实参数和耗时。
+
 ### Kotlin
 
 * [JSON To Kotlin Class (JsonToKotlinClass)](https://plugins.jetbrains.com/plugin/9960-json-to-kotlin-class-jsontokotlinclass-)

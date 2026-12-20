@@ -291,6 +291,9 @@ list.
 * [Gradle Utilities](https://plugins.jetbrains.com/plugin/16800-gradle-utilities)
     * Lists all running Gradle daemons, checks the latest Gradle version, clear gradle caches, and other tools.
 
+* [MyBatis SQL Visualizer](https://plugins.jetbrains.com/plugin/33633-mybatis-sql-visualizer)
+    * Previews the final SQL of MyBatis / MyBatis-Plus wrappers, mapper XML, annotations and JPA/HQL without starting the app; also captures real parameters and timings at runtime.
+
 ### Kotlin
 
 * [JSON To Kotlin Class (JsonToKotlinClass)](https://plugins.jetbrains.com/plugin/9960-json-to-kotlin-class-jsontokotlinclass-)
