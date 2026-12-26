@@ -98,6 +98,10 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 在 IDE 中为常用工具提供 UI，如 JWT 令牌解码器、RegExp 检查器、文本差异等。
 * [EnvFile](https://plugins.jetbrains.com/plugin/7861-envfile)
     * 从 .env、YAML 或 JSON 文件为运行配置设置环境变量。与提供语法高亮的 ".env files support" 插件互补。
+* [ZeroLeak Secret & PII Guard Lite](https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite)
+    * 免费、100% 本地零外发的 EU PII（IBAN MOD-97、税号）与云密钥扫描插件，适用于 JetBrains IDE。
+* [BFSG & WCAG 2.2 AA Guard Lite](https://plugins.jetbrains.com/plugin/37740-bfsg--wcag-2-2-aa-guard-lite)
+    * 免费、100% 本地零外发的 WCAG 2.2 AA / EN 301 549 / 德国 BFSG 静态无障碍检查插件。
 
 ## 版本控制
 

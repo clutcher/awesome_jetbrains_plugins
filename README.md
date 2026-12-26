@@ -110,6 +110,10 @@ list.
 * [EnvFile](https://plugins.jetbrains.com/plugin/7861-envfile)
     * Sets environment variables for run configurations from .env, YAML, or JSON files. Complements ".env files support"
       plugin which provides syntax highlighting.
+* [ZeroLeak Secret & PII Guard Lite](https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite)
+    * Free, 100% local zero-egress EU PII (IBAN MOD-97, tax IDs) and cloud secret scanner for JetBrains IDEs.
+* [BFSG & WCAG 2.2 AA Guard Lite](https://plugins.jetbrains.com/plugin/37740-bfsg--wcag-2-2-aa-guard-lite)
+    * Free, 100% local zero-egress WCAG 2.2 AA / EN 301 549 / German BFSG static accessibility checker for JetBrains IDEs.
 
 ## Version Control
 
