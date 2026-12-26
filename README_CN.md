@@ -148,6 +148,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 显示 OpenCV 图像（ndarray 或 Mat），而无需使用其他工具停止调试器。
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * 允许以二进制/十六进制模式查看和编辑任何文件。
+* [HAProxy Toolkit](https://plugins.jetbrains.com/plugin/35928-haproxy-toolkit)
+    * HAProxy 配置文件（haproxy.cfg）的语言支持：代码补全、导航、快速文档，以及在重载前发现规则顺序、超时、ACL 和后端错误的检查。
 
 ### 与其他工具的集成
 

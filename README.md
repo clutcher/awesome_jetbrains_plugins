@@ -165,6 +165,8 @@ list.
     * Displays an OpenCV Image (ndarray or Mat) without stopping the debugger with additional tools.
 * [BinEd - Binary/Hex Editor](https://plugins.jetbrains.com/plugin/9339-bined--binary-hex-editor)
     * Allows viewing and edit any file in binary/hex mode.
+* [HAProxy Toolkit](https://plugins.jetbrains.com/plugin/35928-haproxy-toolkit)
+    * Language support for HAProxy configuration files (haproxy.cfg): completion, navigation, quick documentation and inspections that catch rule-order, timeout, ACL and backend mistakes before reload.
 
 ### Integrations with other tools
 
