@@ -97,10 +97,6 @@ list.
     * Various tools to manipulate plain strings.
       For example, sorting, filtering etc. You can add shortcut for any operation, the most useful one would be shortcut to switch between cases.
     * Allows case switching(camelCase, snake_case etc.) of any selected string with shortcut or via submenu on mouse right click.
-* [ZeroLeak Lite — PII & Secret Scanner](https://github.com/Liebreich-Software/zeroleak-jetbrains-lite)
-    * Free, 100% local zero-egress EU PII (IBAN MOD-97, tax IDs) and cloud secret scanner plugin for JetBrains IDEs.
-* [BFSG & WCAG 2.2 AA Guard Lite](https://github.com/Liebreich-Software/bfsg-jetbrains-lite)
-    * Free, 100% local zero-egress WCAG 2.2 AA / EN 301 549 / German BFSG static accessibility checker for JetBrains IDEs.
 * [Custom Postfix Templates](https://plugins.jetbrains.com/plugin/9862-custom-postfix-templates)
     * Adds additional postfix autocompletion templates for various languages. By default, no templates are present. You
       need to spend time to find out templates useful for your language/project and manually add them as "Web Template".
@@ -114,6 +110,10 @@ list.
 * [EnvFile](https://plugins.jetbrains.com/plugin/7861-envfile)
     * Sets environment variables for run configurations from .env, YAML, or JSON files. Complements ".env files support"
       plugin which provides syntax highlighting.
+* [ZeroLeak Secret & PII Guard Lite](https://plugins.jetbrains.com/plugin/37739-zeroleak-secret--pii-guard-lite)
+    * Free, 100% local zero-egress EU PII (IBAN MOD-97, tax IDs) and cloud secret scanner for JetBrains IDEs.
+* [BFSG & WCAG 2.2 AA Guard Lite](https://plugins.jetbrains.com/plugin/37740-bfsg--wcag-2-2-aa-guard-lite)
+    * Free, 100% local zero-egress WCAG 2.2 AA / EN 301 549 / German BFSG static accessibility checker for JetBrains IDEs.
 
 ## Version Control
 
