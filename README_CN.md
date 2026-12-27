@@ -32,6 +32,7 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
         * [C/C++](#cc)
         * [Rust](#rust)
         * [Go](#go)
+        * [其他语言](#其他语言)
     * [AI/LLM 集成](#aillm-集成)
     * [主题](#主题)
     * [有趣](#有趣)
@@ -357,6 +358,19 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
 ### Go
 
 所有有价值的 Go 插件现在都由 JetBrains 开发并捆绑到 IDE 中。
+
+### 其他语言
+
+* [Flexible Julia](https://plugins.jetbrains.com/plugin/29356-flexible-julia)
+    * Julia 语言支持，包括代码补全、REPL、包管理器和调试器。付费插件，提供免费试用。
+* [Flexible Haskell](https://plugins.jetbrains.com/plugin/30630-flexible-haskell)
+    * Haskell 语言支持，包括代码补全、GHCi REPL、调试器和 Cabal 文件。付费插件，提供免费试用。
+* [Flexible Elixir](https://plugins.jetbrains.com/plugin/30043-flexible-elixir)
+    * Elixir 和 Phoenix 支持，包括 Credo、HEEx 模板和调试器。付费插件，提供免费试用。
+* [Flexible Solidity](https://plugins.jetbrains.com/plugin/28744-flexible-solidity)
+    * Solidity 语言支持，包括 Foundry 和 Anvil 调试以及安全检查。付费插件，提供免费试用。
+* [Flexible Swift](https://plugins.jetbrains.com/plugin/31023-flexible-swift)
+    * Swift 语言支持，包括代码补全和 LLDB 调试器。付费插件，提供免费试用。
 
 ## AI/LLM 集成
 
