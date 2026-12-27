@@ -33,6 +33,7 @@ list.
         * [C/C++](#cc)
         * [Rust](#rust)
         * [Go](#go)
+        * [Other languages](#other-languages)
     * [AI/LLM Integrations](#aillm-integrations)
     * [Themes](#themes)
     * [Fun](#fun)
@@ -385,6 +386,19 @@ list.
 ### Go
 
 All valuable Go plugins are now developed by JetBrains and are bundled into IDEs.
+
+### Other languages
+
+* [Flexible Julia](https://plugins.jetbrains.com/plugin/29356-flexible-julia)
+    * Julia support with completion, REPL, package manager and debugger. Paid plugin with a free trial.
+* [Flexible Haskell](https://plugins.jetbrains.com/plugin/30630-flexible-haskell)
+    * Haskell support with completion, GHCi REPL, debugger and Cabal files. Paid plugin with a free trial.
+* [Flexible Elixir](https://plugins.jetbrains.com/plugin/30043-flexible-elixir)
+    * Elixir and Phoenix support with Credo, HEEx templates and a debugger. Paid plugin with a free trial.
+* [Flexible Solidity](https://plugins.jetbrains.com/plugin/28744-flexible-solidity)
+    * Solidity support with Foundry and Anvil debugging and security inspections. Paid plugin with a free trial.
+* [Flexible Swift](https://plugins.jetbrains.com/plugin/31023-flexible-swift)
+    * Swift support with completion and an LLDB debugger. Paid plugin with a free trial.
 
 ## AI/LLM Integrations
 
