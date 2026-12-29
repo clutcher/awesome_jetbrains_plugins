@@ -227,6 +227,8 @@ list.
     * Add IDE capabilities for shell scripting (autocomplete, syntax highlight, etc.). Supports Bash, POSIX, and Zsh.
 * [PowerShell](https://plugins.jetbrains.com/plugin/10249-powershell)
     * Add IDE capabilities for PowerShell scripting (autocomplete, syntax highlight, etc.).
+* [PipelineSmith - Jenkins Pipeline Tools](https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools)
+    * Real-time validation of unsaved Jenkinsfiles against your own Jenkins server, plus offline structural checks and Declarative Pipeline completion (free tier with optional Pro trial).
 
 ## Language specific
 
