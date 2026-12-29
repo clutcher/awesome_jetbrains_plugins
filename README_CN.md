@@ -205,6 +205,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 添加用于 shell 脚本编写的 IDE 功能（自动完成、语法突出显示等）。支持 Bash、POSIX 和 Zsh。
 * [PowerShell](https://plugins.jetbrains.com/plugin/10249-powershell)
     * 为 PowerShell 脚本添加 IDE 功能（自动完成、语法突出显示等）。
+* [PipelineSmith - Jenkins Pipeline Tools](https://plugins.jetbrains.com/plugin/37688-pipelinesmith--jenkins-pipeline-tools)
+    * 在编辑器内直接调用你自己的 Jenkins 服务器实时校验未保存的 Jenkinsfile，并提供离线结构检查、Declarative 补全和来自本机 Jenkins 实例的步骤提示（免费版 + 可选 Pro 7 天试用）。
 
 ## 特定语言
 
