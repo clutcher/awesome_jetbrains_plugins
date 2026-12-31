@@ -184,6 +184,9 @@ list.
     * Adds integration with Jira - view and update statuses of Jira issues from the IDE.
 * [Bitbucket Integration Pro](https://plugins.jetbrains.com/plugin/13538-bitbucket-integration-pro)
     * Adds integration with BitBucket - review PR in IDE, approve/decline/merge PRs, etc.
+* [Data Browser for Firestore](https://plugins.jetbrains.com/plugin/37906-data-browser-for-firestore)
+    * Paid plugin with a trial to browse, filter and edit Firestore documents in a tool window. Reading from the local
+      emulator is free.
 
 ### Miscellaneous
 

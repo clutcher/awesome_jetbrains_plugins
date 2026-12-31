@@ -165,6 +165,8 @@ WebStorm、PhpStorm、Rider、CLion、RubyMine、GoLand、RustRover、DataGrip�
     * 添加与 Jira 的集成 - 从 IDE 查看和更新 Jira 问题的状态。
 * [Bitbucket Integration Pro](https://plugins.jetbrains.com/plugin/13538-bitbucket-integration-pro)
     * 添加与 BitBucket 的集成 - 在 IDE 中审查 PR、批准/拒绝/合并 PR 等。
+* [Data Browser for Firestore](https://plugins.jetbrains.com/plugin/37906-data-browser-for-firestore)
+    * 付费插件（提供试用），可在工具窗口中浏览、筛选和编辑 Firestore 文档。读取本地模拟器中的数据免费。
 
 ### 杂项
 
